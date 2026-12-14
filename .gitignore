@@ -1,0 +1,9 @@
+# The repo is the public face. The app (compiled server, minified web)
+# and the installers are built by scripts/make-release.sh in the private repo;
+# installers are uploaded to the GitHub Releases page, never committed.
+app/
+dist/
+*.so
+*.pyd
+*.msi
+*.exe

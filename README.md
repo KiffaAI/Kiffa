@@ -134,6 +134,10 @@ installs nothing, downloads nothing and needs no administrator rights. Open a
 **Hardware probe report** issue, paste the summary, and attach the archive it
 creates.
 
+## Roadmap
+
+What is being worked on and what comes next: [ROADMAP.md](https://github.com/KiffaAI/Kiffa/blob/main/ROADMAP.md) in the Kiffa repository.
+
 ## Third-party software
 
 Kiffa includes open-source components under their own licences; see

@@ -6,8 +6,8 @@ archive plus a summary to paste into a GitHub issue. Nothing is uploaded; nothin
 unless --pull is given. Standard library only.
 
     bash runtime-probe.sh --model ~/models/small.gguf [--model big-moe.gguf]
-    bash runtime-probe.sh --model m.gguf --image homeai-homeai-cuda:latest \\
-                          --image ghcr.io/ggml-org/llama.cpp:full-vulkan-b12063
+    bash runtime-probe.sh --model m.gguf --image kiffa-kiffa-cuda:latest \\
+                          --image ghcr.io/ggml-org/llama.cpp:full-vulkan-b13326
     bash runtime-probe.sh --model m.gguf --bin /path/to/llama.cpp/build/bin
 
 Where llama.cpp comes from (every source given is tried; each is an avenue):
@@ -145,7 +145,7 @@ def gpu_flags(facts: dict) -> list[str]:
 
 def discover_images() -> list[str]:
     rc, out, _ = sh(["docker", "images", "--format", "{{.Repository}}:{{.Tag}}"])
-    return [l for l in out.splitlines() if rc == 0 and re.match(r"homeai-homeai-\w+:latest$", l)]
+    return [l for l in out.splitlines() if rc == 0 and re.match(r"kiffa-kiffa-\w+:latest$", l)]
 
 
 class Source:
